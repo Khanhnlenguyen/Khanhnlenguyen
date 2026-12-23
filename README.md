@@ -13,7 +13,7 @@ I'm a Computer Science student at the Industrial University of Ho Chi Minh City 
 
 **MeterReadAI: Segmenting and reading water meters with YOLO and CRNN**<br>
 First author · SSRC 2026, the student research conference of IUH's IT faculty<br>
-[Paper (Vietnamese)](https://ssrc.fit.iuh.edu.vn/conf/article/view/500) · [Code](https://github.com/GiaThinh110605/MeterReadAI) · [Demo](https://huggingface.co/spaces/Thinh11062005/MeterReadAI)
+[Paper (Vietnamese)](https://ssrc.fit.iuh.edu.vn/conf/article/view/500) · [Code](https://github.com/GiaThinh110605/MeterReadAI) · [Demo](https://huggingface.co/spaces/Thinh11062005/MeterReadAI) (sleeps when idle, press Restart to wake it)
 
 - On cropped digit strips, the CRNN reads the whole number correctly in 95.96% and 89.96% of cases on two test sets. Untuned Tesseract manages 3.54% and 3.18%.
 - From the original photo, the integer part is right in 65.6–72.0% of 125 images. Closing that gap is the open problem.
