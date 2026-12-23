@@ -1,0 +1,220 @@
+# Hi, I'm Nguyễn Lê Nguyên Khánh
+
+I'm a Computer Science student at the Industrial University of Ho Chi Minh City (IUH), working on computer vision, NLP and on-device AI. I train models, measure where they fail, and build them into apps that people can use.
+
+> [!TIP]
+> **Three of my projects run live, nothing to install.**
+>
+> [![Review Scorer status](https://img.shields.io/website?url=https%3A%2F%2Fkhanhnlenguyen.github.io%2Fvietnamese-absa-language-apps%2F&label=Review%20Scorer&up_message=online&style=flat-square)](https://khanhnlenguyen.github.io/vietnamese-absa-language-apps/) Type a Vietnamese app review and see it rated for lessons, app and price.<br>
+> [![PCB Defect Detection status](https://img.shields.io/website?url=https%3A%2F%2Fpcb-defect-detection.netlify.app%2F&label=PCB%20Defect%20Detection&up_message=online&style=flat-square)](https://pcb-defect-detection.netlify.app/) Drop in a circuit-board photo and watch the defects get boxed.<br>
+> [![G-STAR Bookstore status](https://img.shields.io/website?url=https%3A%2F%2Fgstar-bookstore.vercel.app%2F&label=G-STAR%20Bookstore&up_message=online&style=flat-square)](https://gstar-bookstore.vercel.app/) Browse the shop, fill a cart and try a discount code.
+
+## Research
+
+**MeterReadAI: Segmenting and reading water meters with YOLO and CRNN**<br>
+First author · SSRC 2026, the student research conference of IUH's IT faculty<br>
+[Paper (Vietnamese)](https://ssrc.fit.iuh.edu.vn/conf/article/view/500) · [Code](https://github.com/GiaThinh110605/MeterReadAI) · [Demo](https://huggingface.co/spaces/Thinh11062005/MeterReadAI)
+
+- On cropped digit strips, the CRNN reads the whole number correctly in 95.96% and 89.96% of cases on two test sets. Untuned Tesseract manages 3.54% and 3.18%.
+- From the original photo, the integer part is right in 65.6–72.0% of 125 images. Closing that gap is the open problem.
+- My part: the YOLOv8n-seg baseline, the distilled YOLO11 models, and the extra experiments for the paper's revision.
+
+<details>
+<summary><b>How a photo becomes a bill</b></summary>
+<br>
+
+```mermaid
+flowchart LR
+    A[Photo of<br>the meter] --> B[YOLO11-seg<br>finds the digits]
+    B --> C[Crop the<br>digit strip]
+    C --> D[CRNN reads<br>the number]
+    D --> E[Meter reader<br>confirms it]
+    E --> F[Tiered<br>water bill]
+```
+
+</details>
+
+## Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Khanhnlenguyen/EnjoyChemistry"><img src="assets/enjoychemistry.jpg" width="100%" alt="Enjoy Chemistry: three phone screens showing the home page, an AR boss and the virtual lab"></a>
+      <h3><a href="https://github.com/Khanhnlenguyen/EnjoyChemistry">Enjoy Chemistry</a></h3>
+      <p>An Android game that scans paper chemistry cards and stands the molecule on your desk in AR. Six ONNX models run on the phone, backed by a FastAPI server.</p>
+      <p><b>Solo</b> · Unity 6, C#, PyTorch, FastAPI, Docker</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Khanhnlenguyen/vietnamese-absa-language-apps"><img src="assets/review-scorer.jpg" width="100%" alt="Review Scorer: a Vietnamese review scored 5 for lessons and 2 for price"></a>
+      <h3><a href="https://github.com/Khanhnlenguyen/vietnamese-absa-language-apps">Review Scorer</a></h3>
+      <p>Reads Vietnamese reviews of five language-learning apps, slang and emoji included, and underlines the words that moved each score. The web model is only 0.8 MB.</p>
+      <p><b>Team of 3</b> · PyTorch, scikit-learn, JavaScript · <a href="https://khanhnlenguyen.github.io/vietnamese-absa-language-apps/">Live demo</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/GiaThinh110605/MeterReadAI"><img src="assets/meterreadai.jpg" width="100%" alt="MeterReadAI: the WaterFlow screen reading 0010942 from a photo of a water meter"></a>
+      <h3><a href="https://github.com/GiaThinh110605/MeterReadAI">MeterReadAI</a></h3>
+      <p>The full app around the paper: it reads the meter, checks the number and issues the bill, with separate screens for customers, meter readers and admins.</p>
+      <p><b>Team of 7</b> · YOLO11, CRNN, FastAPI, React, Docker</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://pcb-defect-detection.netlify.app/"><img src="assets/pcb-defects.jpg" width="100%" alt="PCB Defect Detection: a green circuit board with eight detections boxed in yellow"></a>
+      <h3><a href="https://pcb-defect-detection.netlify.app/">PCB Defect Detection</a></h3>
+      <p>Finds 10 kinds of defect on circuit boards. A 12 MB YOLOv8n runs in the browser with WebAssembly, so photos never leave the device.</p>
+      <p><b>Team of 3</b> · YOLOv8, ONNX Runtime Web, JavaScript · <a href="https://pcb-defect-detection.netlify.app/">Live demo</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://gstar-bookstore.vercel.app/"><img src="assets/gstar-bookstore.jpg" width="100%" alt="G-STAR Bookstore: the discount code page"></a>
+      <h3><a href="https://gstar-bookstore.vercel.app/">G-STAR Bookstore</a></h3>
+      <p>An online bookshop with accent-free search, discount codes, order tracking and an admin area. A test has 12 buyers race for the last 3 copies to prove stock never oversells.</p>
+      <p><b>Solo</b> · Next.js, React, TypeScript, PostgreSQL · <a href="https://gstar-bookstore.vercel.app/">Live demo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/moc-coffee-house.jpg" width="100%" alt="Mộc Coffee House: 168 automated web test cases, 139 data-driven C# tests and 7 bugs the first test suite missed">
+      <h3>Mộc Coffee House</h3>
+      <p>A drinks-ordering site built to be tested: unit, API, end-to-end, accessibility and mutation tests, including a connection that drops right after the order is placed.</p>
+      <p><b>Solo</b> · Node.js, Playwright, Stryker, axe-core, .NET</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/llm-robustness.jpg" width="100%" alt="LLM Prompt Robustness: attack success falls from 22.5% with the original prompt to 16.0% with the hardened prompt">
+      <h3>LLM Prompt Robustness</h3>
+      <p>Attacks 8 language models with 50 adversarial prompts and scores what leaks, then tests two defences: a stricter system prompt and LoRA classifiers.</p>
+      <p><b>Team of 2</b> · Ollama, OpenRouter, LoRA, Transformers</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/toxic-comments.jpg" width="100%" alt="Toxic Comment Classification: 22,831 clean, 8,479 offensive, 7,769 spam and 3,610 hate speech comments">
+      <h3>Toxic Comment Classification</h3>
+      <p>Collected 58,561 comments from Google Play and YouTube, labelled them with an LLM, had two people re-check 500, and compared 7 models from TF-IDF to PhoBERT.</p>
+      <p><b>Team of 3</b> · PyTorch, PhoBERT, XLM-RoBERTa, TextCNN</p>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>Inside Enjoy Chemistry: screenshots and the six models</b></summary>
+<br>
+
+| Card scan | AR boss | Battle arena | Virtual lab |
+| :-: | :-: | :-: | :-: |
+| <img src="https://raw.githubusercontent.com/Khanhnlenguyen/EnjoyChemistry/main/Docs/images/scan.jpg" width="190" alt="Scanning a sulfur card"> | <img src="https://raw.githubusercontent.com/Khanhnlenguyen/EnjoyChemistry/main/Docs/images/ar_boss.jpg" width="190" alt="Fighting a sodium dragon in AR"> | <img src="https://raw.githubusercontent.com/Khanhnlenguyen/EnjoyChemistry/main/Docs/images/arena.jpg" width="190" alt="Answering a question to attack in the arena"> | <img src="https://raw.githubusercontent.com/Khanhnlenguyen/EnjoyChemistry/main/Docs/images/lab.jpg" width="190" alt="Testing an acid with litmus paper"> |
+
+| Model | Job |
+| :-- | :-- |
+| CardSeg | Finds cards in the camera frame |
+| CardNet | Reads printed cards, 61 classes |
+| HandNet | Reads handwritten symbols, 142 classes |
+| SurfNet | Suggests where the desk surface is |
+| ObjNet | Recognises everyday objects |
+| ChemQA | Finds the passage that answers a question |
+
+On backgrounds it never trained on, the whole chain reads 84.24% of printed cards. Given the correct card frame, CardNet alone reaches 99.62%, so finding the card is the step to improve.
+
+</details>
+
+<details>
+<summary><b>Inside Review Scorer: the data leak behind a good-looking score</b></summary>
+<br>
+
+The first version reported 64.5% accuracy for its SVM. On review, 79% of the test sentences were already in the training set, because the data had been duplicated before it was split.
+
+| SVM | Accuracy, 5 levels |
+| :-- | --: |
+| First version, as reported | 64.5% |
+| First version, on unseen sentences | 54.0% |
+| Rebuilt pipeline, on the same unseen sentences | 62.5% |
+
+The rebuilt pipeline splits by review text, so no sentence appears on both sides.
+
+</details>
+
+<details>
+<summary><b>Inside PCB Defect Detection: when half the labels point at the wrong spot</b></summary>
+<br>
+
+One of the two datasets held rotated copies of its images whose labels had never been rotated. The same model scored 0.49 mAP50 against those labels and 0.88 against correct ones, so the preparation script now finds and drops the bad copies.
+
+| Test set | Images | mAP50 | Recall |
+| :-- | --: | --: | --: |
+| Close-up photos | 2,051 | 0.756 | 0.736 |
+| Whole boards, never seen in training | 120 | 0.925 | 0.930 |
+
+Whole boards still raise too many false alarms: precision there is 0.602.
+
+</details>
+
+<details>
+<summary><b>Inside Mộc Coffee House: testing the tests</b></summary>
+<br>
+
+| Check | Result |
+| :-- | :-- |
+| Unit and API tests | 137 of 137 pass |
+| End-to-end, on desktop, mobile and 320 px screens | 93 of 93 runs pass |
+| Server code coverage | 99.6% of lines |
+| Mutation testing | 336 of 342 planted faults caught (98.2%) |
+| Accessibility, axe-core | 0 WCAG 2.2 AA violations found |
+
+The first mutation run let 24 planted faults through, which led to 5 new test cases and stricter versions of many others. The rebuilt suite also caught 7 bugs that the first version's 70 tests had missed, including a request that crashed the whole server.
+
+</details>
+
+## Tools I work with
+
+<table>
+  <tr>
+    <td><b>AI:</b></td>
+    <td>
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B" height="25" alt="Python">
+    <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" height="25" alt="PyTorch">
+    <img src="https://img.shields.io/badge/YOLO-6F3FF5?style=for-the-badge&logo=ultralytics&logoColor=white" height="25" alt="YOLO">
+    <img src="https://img.shields.io/badge/OpenCV-C2185B?style=for-the-badge&logo=opencv&logoColor=white" height="25" alt="OpenCV">
+    <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" height="25" alt="Hugging Face">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Data:</b></td>
+    <td>
+    <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" height="25" alt="scikit-learn">
+    <img src="https://img.shields.io/badge/pandas-E70488?style=for-the-badge&logo=pandas&logoColor=white" height="25" alt="pandas">
+    <img src="https://img.shields.io/badge/NumPy-2A8FBD?style=for-the-badge&logo=numpy&logoColor=white" height="25" alt="NumPy">
+    <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" height="25" alt="Matplotlib">
+    <img src="https://img.shields.io/badge/Kaggle-0C97D0?style=for-the-badge&logo=kaggle&logoColor=white" height="25" alt="Kaggle">
+    </td>
+  </tr>
+  <tr>
+    <td><b>App &amp; web:</b></td>
+    <td>
+    <img src="https://img.shields.io/badge/Unity-222C37?style=for-the-badge&logo=unity&logoColor=white" height="25" alt="Unity">
+    <img src="https://img.shields.io/badge/C%23-8E3B9E?style=for-the-badge" height="25" alt="C#">
+    <img src="https://img.shields.io/badge/Android-2B9A4A?style=for-the-badge&logo=android&logoColor=white" height="25" alt="Android">
+    <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" height="25" alt="Next.js">
+    <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" height="25" alt="React">
+    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" height="25" alt="TypeScript">
+    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" height="25" alt="JavaScript">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Backend &amp; Testing:</b></td>
+    <td>
+    <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" height="25" alt="FastAPI">
+    <img src="https://img.shields.io/badge/SQL-E38C00?style=for-the-badge" height="25" alt="SQL">
+    <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" height="25" alt="PostgreSQL">
+    <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" height="25" alt="Docker">
+    <img src="https://img.shields.io/badge/Playwright-E2574C?style=for-the-badge" height="25" alt="Playwright">
+    </td>
+  </tr>
+</table>
+
+## Recently updated
+
+<!-- repos:start -->
+- [vietnamese-absa-language-apps](https://github.com/Khanhnlenguyen/vietnamese-absa-language-apps) · Jupyter Notebook · 23 Dec 2026
+- [EnjoyChemistry](https://github.com/Khanhnlenguyen/EnjoyChemistry) · C# · 22 Dec 2026
+<!-- repos:end -->
+
+<sub>This list refreshes itself every day with GitHub Actions.</sub>
