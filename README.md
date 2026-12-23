@@ -44,8 +44,8 @@ First author · SSRC 2026, the student research conference of IUH's IT faculty<b
       <p><b>Team of 7</b> · YOLO11, CRNN, FastAPI, React, Docker</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://pcb-defect-detection.netlify.app/"><img src="assets/pcb-defects.jpg" width="100%" alt="PCB Defect Detection: a circuit board with defects boxed in yellow and the web demo on a phone"></a>
-      <h3><a href="https://pcb-defect-detection.netlify.app/">PCB Defect Detection</a></h3>
+      <a href="https://github.com/Khanhnlenguyen/pcb-defect-detection"><img src="assets/pcb-defects.jpg" width="100%" alt="PCB Defect Detection: a circuit board with defects boxed in yellow and the web demo on a phone"></a>
+      <h3><a href="https://github.com/Khanhnlenguyen/pcb-defect-detection">PCB Defect Detection</a></h3>
       <p>Finds 10 kinds of defect on circuit boards. A 12 MB YOLOv8n runs in the browser with WebAssembly, so photos never leave the device.</p>
       <p><b>Team of 3</b> · YOLOv8, ONNX Runtime Web, JavaScript · <a href="https://pcb-defect-detection.netlify.app/">Live demo</a></p>
     </td>
@@ -66,14 +66,14 @@ First author · SSRC 2026, the student research conference of IUH's IT faculty<b
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/llm-robustness.jpg" width="100%" alt="LLM Prompt Robustness: one attack prompt, TinyLlama starts to leak and Llama 3.1 refuses">
-      <h3>LLM Prompt Robustness</h3>
+      <a href="https://github.com/Khanhnlenguyen/llm-prompt-robustness"><img src="assets/llm-robustness.jpg" width="100%" alt="LLM Prompt Robustness: one attack prompt, TinyLlama starts to leak and Llama 3.1 refuses"></a>
+      <h3><a href="https://github.com/Khanhnlenguyen/llm-prompt-robustness">LLM Prompt Robustness</a></h3>
       <p>Attacks 8 language models with 50 adversarial prompts and scores what leaks, then tests two defences: a stricter system prompt and LoRA classifiers.</p>
       <p><b>Team of 2</b> · Ollama, OpenRouter, LoRA, Transformers</p>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/toxic-comments.jpg" width="100%" alt="Toxic Comment Classification: four Vietnamese comments labelled clean, spam, offensive and hate">
-      <h3>Toxic Comment Classification</h3>
+      <a href="https://github.com/Khanhnlenguyen/vietnamese-toxic-comment-classification"><img src="assets/toxic-comments.jpg" width="100%" alt="Toxic Comment Classification: four Vietnamese comments labelled clean, spam, offensive and hate"></a>
+      <h3><a href="https://github.com/Khanhnlenguyen/vietnamese-toxic-comment-classification">Toxic Comment Classification</a></h3>
       <p>Collected 58,561 comments from Google Play and YouTube, labelled them with an LLM, had two people re-check 500, and compared 7 models from TF-IDF to PhoBERT.</p>
       <p><b>Team of 3</b> · PyTorch, PhoBERT, XLM-RoBERTa, TextCNN</p>
     </td>
