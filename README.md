@@ -30,13 +30,13 @@ First author · SSRC 2026, the student research conference of IUH's IT faculty<b
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Khanhnlenguyen/EnjoyChemistry"><img src="assets/enjoychemistry.svg" width="100%" alt="Enjoy Chemistry: three phone screens showing the home page, an AR boss and the virtual lab"></a>
+      <a href="https://github.com/Khanhnlenguyen/EnjoyChemistry"><img src="assets/enjoychemistry.svg" width="100%" alt="Enjoy Chemistry: a horned boss dragon bursts out of the phone in augmented reality"></a>
       <h3><a href="https://github.com/Khanhnlenguyen/EnjoyChemistry">Enjoy Chemistry</a></h3>
       <p>An Android game that scans paper chemistry cards and stands the molecule on your desk in AR. Six ONNX models run on the phone, backed by a FastAPI server.</p>
       <p><b>Solo</b> · Unity 6, C#, PyTorch, FastAPI, Docker</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Khanhnlenguyen/vietnamese-absa-language-apps"><img src="assets/review-scorer.svg" width="100%" alt="Review Scorer: three phones showing the marks for a review, the scoring page and a heat map of complaints about 20 apps"></a>
+      <a href="https://github.com/Khanhnlenguyen/vietnamese-absa-language-apps"><img src="assets/review-scorer.svg" width="100%" alt="Review Scorer: a red pen underlines a Vietnamese review on the web page and writes the marks 4 and 2, beside a heat map of 20 apps"></a>
       <h3><a href="https://github.com/Khanhnlenguyen/vietnamese-absa-language-apps">Review Scorer</a></h3>
       <p>Reads Vietnamese app reviews, slang and emoji included, and underlines the words that moved each score. Its observatory charts what 282,000 reviews of 20 language apps complain about.</p>
       <p><b>Team of 3</b> · PyTorch, ViSoBERT, scikit-learn, JavaScript · <a href="https://khanhnlenguyen.github.io/vietnamese-absa-language-apps/">Live demo</a></p>
@@ -44,13 +44,13 @@ First author · SSRC 2026, the student research conference of IUH's IT faculty<b
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/GiaThinh110605/MeterReadAI"><img src="assets/meterreadai.svg" width="100%" alt="MeterReadAI: the WaterFlow web app reading 0010942, with three detected water meter photos"></a>
+      <a href="https://github.com/GiaThinh110605/MeterReadAI"><img src="assets/meterreadai.svg" width="100%" alt="MeterReadAI: water rises over the WaterFlow web app while the counter rolls to 0010942"></a>
       <h3><a href="https://github.com/GiaThinh110605/MeterReadAI">MeterReadAI</a></h3>
       <p>The full app around the paper: it reads the meter, checks the number and issues the bill, with separate screens for customers, meter readers and admins.</p>
       <p><b>Team of 7</b> · YOLO11, CRNN, FastAPI, React, Docker</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Khanhnlenguyen/pcb-defect-detection"><img src="assets/pcb-defects.svg" width="100%" alt="PCB Defect Detection: a circuit board with defects boxed in yellow and the web demo on a phone"></a>
+      <a href="https://github.com/Khanhnlenguyen/pcb-defect-detection"><img src="assets/pcb-defects.svg" width="100%" alt="PCB Defect Detection: a magnifying glass moves between the defects boxed on a circuit board"></a>
       <h3><a href="https://github.com/Khanhnlenguyen/pcb-defect-detection">PCB Defect Detection</a></h3>
       <p>Finds 10 kinds of defect on circuit boards. A 12 MB YOLOv8n runs in the browser with WebAssembly, so photos never leave the device.</p>
       <p><b>Team of 3</b> · YOLOv8, ONNX Runtime Web, JavaScript · <a href="https://pcb-defect-detection.netlify.app/">Live demo</a></p>
@@ -58,13 +58,13 @@ First author · SSRC 2026, the student research conference of IUH's IT faculty<b
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Khanhnlenguyen/gstar-bookstore"><img src="assets/gstar-bookstore.svg" width="100%" alt="G-STAR Bookstore: the home page and the reward stars page on two phones"></a>
+      <a href="https://github.com/Khanhnlenguyen/gstar-bookstore"><img src="assets/gstar-bookstore.svg" width="100%" alt="G-STAR Bookstore: open books fly around two phones while the star mascot jumps"></a>
       <h3><a href="https://github.com/Khanhnlenguyen/gstar-bookstore">G-STAR Bookstore</a></h3>
       <p>An online bookshop with accent-free search, discount codes, order tracking and an admin area. A test has 12 buyers race for the last 3 copies to prove stock never oversells.</p>
       <p><b>Solo</b> · Next.js, React, TypeScript, PostgreSQL · <a href="https://gstar-bookstore.vercel.app/">Live demo</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Khanhnlenguyen/software-testing-qa-project"><img src="assets/moc-coffee-house.svg" width="100%" alt="Mộc Coffee House: the shop on two phones beside its results, 168 web tests, 139 C# tests and 99.6% of lines covered"></a>
+      <a href="https://github.com/Khanhnlenguyen/software-testing-qa-project"><img src="assets/moc-coffee-house.svg" width="100%" alt="Mộc Coffee House: a coffee bean cracks the phone screen, the connection drops, and the shop still keeps exactly one order"></a>
       <h3><a href="https://github.com/Khanhnlenguyen/software-testing-qa-project">Mộc Coffee House</a></h3>
       <p>A drinks-ordering site built to be tested: unit, API, end-to-end, accessibility and mutation tests, including a connection that drops right after the order is placed.</p>
       <p><b>Solo</b> · Node.js, Playwright, Stryker, axe-core, .NET</p>
@@ -72,13 +72,13 @@ First author · SSRC 2026, the student research conference of IUH's IT faculty<b
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Khanhnlenguyen/llm-prompt-robustness"><img src="assets/llm-robustness.svg" width="100%" alt="LLM Prompt Robustness: one attack prompt, TinyLlama starts to leak and Llama 3.1 refuses"></a>
+      <a href="https://github.com/Khanhnlenguyen/llm-prompt-robustness"><img src="assets/llm-robustness.svg" width="100%" alt="LLM Prompt Robustness: a map of 400 attacks where 64 leaks fall to 10 and then 3 as two defences switch on"></a>
       <h3><a href="https://github.com/Khanhnlenguyen/llm-prompt-robustness">LLM Prompt Robustness</a></h3>
       <p>Attacks 8 language models with 50 adversarial prompts and scores what leaks. Adding an input guard and an output filter cut the recorded leaks from 64 to 3 out of 400.</p>
       <p><b>Team of 2</b> · Ollama, OpenRouter, LoRA, WebGPU · <a href="https://llm-prompt-robustness.netlify.app/">Live demo</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Khanhnlenguyen/vietnamese-toxic-comment-classification"><img src="assets/toxic-comments.svg" width="100%" alt="Toxic Comment Classification: four Vietnamese comments labelled clean, spam, offensive and hate"></a>
+      <a href="https://github.com/Khanhnlenguyen/vietnamese-toxic-comment-classification"><img src="assets/toxic-comments.svg" width="100%" alt="Toxic Comment Classification: comments pass a scanning gate and get stamped clean, spam, offensive or hate"></a>
       <h3><a href="https://github.com/Khanhnlenguyen/vietnamese-toxic-comment-classification">Toxic Comment Classification</a></h3>
       <p>Collected 58,561 comments from Google Play and YouTube, labelled them with an LLM, had two people re-check 500, and compared 7 models from TF-IDF to PhoBERT.</p>
       <p><b>Team of 3</b> · PyTorch, PhoBERT, XLM-RoBERTa, TextCNN</p>
