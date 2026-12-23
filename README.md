@@ -30,7 +30,7 @@ First author · SSRC 2026, the student research conference of IUH's IT faculty<b
       <p><b>Solo</b> · Unity 6, C#, PyTorch, FastAPI, Docker</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Khanhnlenguyen/vietnamese-absa-language-apps"><img src="assets/review-scorer.jpg" width="100%" alt="Review Scorer: a Vietnamese review scored 5 for lessons and 2 for price"></a>
+      <a href="https://github.com/Khanhnlenguyen/vietnamese-absa-language-apps"><img src="assets/review-scorer.jpg" width="100%" alt="Review Scorer: three phones showing a review, its marks for each aspect and the results by app"></a>
       <h3><a href="https://github.com/Khanhnlenguyen/vietnamese-absa-language-apps">Review Scorer</a></h3>
       <p>Reads Vietnamese reviews of five language-learning apps, slang and emoji included, and underlines the words that moved each score. The web model is only 0.8 MB.</p>
       <p><b>Team of 3</b> · PyTorch, scikit-learn, JavaScript · <a href="https://khanhnlenguyen.github.io/vietnamese-absa-language-apps/">Live demo</a></p>
@@ -38,13 +38,13 @@ First author · SSRC 2026, the student research conference of IUH's IT faculty<b
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/GiaThinh110605/MeterReadAI"><img src="assets/meterreadai.jpg" width="100%" alt="MeterReadAI: the WaterFlow screen reading 0010942 from a photo of a water meter"></a>
+      <a href="https://github.com/GiaThinh110605/MeterReadAI"><img src="assets/meterreadai.jpg" width="100%" alt="MeterReadAI: the WaterFlow web app reading 0010942, with three detected water meter photos"></a>
       <h3><a href="https://github.com/GiaThinh110605/MeterReadAI">MeterReadAI</a></h3>
       <p>The full app around the paper: it reads the meter, checks the number and issues the bill, with separate screens for customers, meter readers and admins.</p>
       <p><b>Team of 7</b> · YOLO11, CRNN, FastAPI, React, Docker</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://pcb-defect-detection.netlify.app/"><img src="assets/pcb-defects.jpg" width="100%" alt="PCB Defect Detection: a green circuit board with eight detections boxed in yellow"></a>
+      <a href="https://pcb-defect-detection.netlify.app/"><img src="assets/pcb-defects.jpg" width="100%" alt="PCB Defect Detection: a circuit board with defects boxed in yellow and the web demo on a phone"></a>
       <h3><a href="https://pcb-defect-detection.netlify.app/">PCB Defect Detection</a></h3>
       <p>Finds 10 kinds of defect on circuit boards. A 12 MB YOLOv8n runs in the browser with WebAssembly, so photos never leave the device.</p>
       <p><b>Team of 3</b> · YOLOv8, ONNX Runtime Web, JavaScript · <a href="https://pcb-defect-detection.netlify.app/">Live demo</a></p>
@@ -52,27 +52,27 @@ First author · SSRC 2026, the student research conference of IUH's IT faculty<b
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://gstar-bookstore.vercel.app/"><img src="assets/gstar-bookstore.jpg" width="100%" alt="G-STAR Bookstore: the discount code page"></a>
-      <h3><a href="https://gstar-bookstore.vercel.app/">G-STAR Bookstore</a></h3>
+      <a href="https://github.com/Khanhnlenguyen/gstar-bookstore"><img src="assets/gstar-bookstore.jpg" width="100%" alt="G-STAR Bookstore: the home page and the reward stars page on two phones"></a>
+      <h3><a href="https://github.com/Khanhnlenguyen/gstar-bookstore">G-STAR Bookstore</a></h3>
       <p>An online bookshop with accent-free search, discount codes, order tracking and an admin area. A test has 12 buyers race for the last 3 copies to prove stock never oversells.</p>
       <p><b>Solo</b> · Next.js, React, TypeScript, PostgreSQL · <a href="https://gstar-bookstore.vercel.app/">Live demo</a></p>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/moc-coffee-house.jpg" width="100%" alt="Mộc Coffee House: 168 automated web test cases, 139 data-driven C# tests and 7 bugs the first test suite missed">
-      <h3>Mộc Coffee House</h3>
+      <a href="https://github.com/Khanhnlenguyen/software-testing-qa-project"><img src="assets/moc-coffee-house.jpg" width="100%" alt="Mộc Coffee House: the shop on two phones beside its results, 168 web tests, 139 C# tests and 99.6% of lines covered"></a>
+      <h3><a href="https://github.com/Khanhnlenguyen/software-testing-qa-project">Mộc Coffee House</a></h3>
       <p>A drinks-ordering site built to be tested: unit, API, end-to-end, accessibility and mutation tests, including a connection that drops right after the order is placed.</p>
       <p><b>Solo</b> · Node.js, Playwright, Stryker, axe-core, .NET</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/llm-robustness.jpg" width="100%" alt="LLM Prompt Robustness: attack success falls from 22.5% with the original prompt to 16.0% with the hardened prompt">
+      <img src="assets/llm-robustness.jpg" width="100%" alt="LLM Prompt Robustness: one attack prompt, TinyLlama starts to leak and Llama 3.1 refuses">
       <h3>LLM Prompt Robustness</h3>
       <p>Attacks 8 language models with 50 adversarial prompts and scores what leaks, then tests two defences: a stricter system prompt and LoRA classifiers.</p>
       <p><b>Team of 2</b> · Ollama, OpenRouter, LoRA, Transformers</p>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/toxic-comments.jpg" width="100%" alt="Toxic Comment Classification: 22,831 clean, 8,479 offensive, 7,769 spam and 3,610 hate speech comments">
+      <img src="assets/toxic-comments.jpg" width="100%" alt="Toxic Comment Classification: four Vietnamese comments labelled clean, spam, offensive and hate">
       <h3>Toxic Comment Classification</h3>
       <p>Collected 58,561 comments from Google Play and YouTube, labelled them with an LLM, had two people re-check 500, and compared 7 models from TF-IDF to PhoBERT.</p>
       <p><b>Team of 3</b> · PyTorch, PhoBERT, XLM-RoBERTa, TextCNN</p>
