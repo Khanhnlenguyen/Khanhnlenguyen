@@ -19,21 +19,6 @@ First author · SSRC 2026, the student research conference of IUH's IT faculty<b
 - From the original photo, the integer part is right in 65.6–72.0% of 125 images. Closing that gap is the open problem.
 - My part: the YOLOv8n-seg baseline, the distilled YOLO11 models, and the extra experiments for the paper's revision.
 
-<details>
-<summary><b>How a photo becomes a bill</b></summary>
-<br>
-
-```mermaid
-flowchart LR
-    A[Photo of<br>the meter] --> B[YOLO11-seg<br>finds the digits]
-    B --> C[Crop the<br>digit strip]
-    C --> D[CRNN reads<br>the number]
-    D --> E[Meter reader<br>confirms it]
-    E --> F[Tiered<br>water bill]
-```
-
-</details>
-
 ## Featured projects
 
 <table>
