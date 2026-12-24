@@ -188,6 +188,7 @@ The first mutation run let 24 planted faults through, which led to 5 new test ca
     <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" height="25" alt="PyTorch">
     <img src="https://img.shields.io/badge/YOLO-6F3FF5?style=for-the-badge&logo=ultralytics&logoColor=white" height="25" alt="YOLO">
     <img src="https://img.shields.io/badge/OpenCV-C2185B?style=for-the-badge&logo=opencv&logoColor=white" height="25" alt="OpenCV">
+    <img src="https://img.shields.io/badge/NLP-00897B?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNNCAyaDE2YTMgMyAwIDAgMSAzIDN2MTBhMyAzIDAgMCAxLTMgM2gtOGwtNiA1di01SDRhMyAzIDAgMCAxLTMtM1Y1YTMgMyAwIDAgMSAzLTN6bTIgNC41MDB2MmgxMnYtMnptMCA0LjUwMHYyaDh2LTJ6Ii8%2BPC9zdmc%2B" height="25" alt="NLP">
     <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" height="25" alt="Hugging Face">
     </td>
   </tr>
