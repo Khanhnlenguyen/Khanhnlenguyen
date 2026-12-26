@@ -117,10 +117,17 @@ First author · SSRC 2026, the student research conference of IUH's IT faculty<b
     <td><b>Backend &amp; Testing:</b></td>
     <td>
     <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" height="25" alt="FastAPI">
-    <img src="https://img.shields.io/badge/SQL-E38C00?style=for-the-badge" height="25" alt="SQL">
+    <img src="https://img.shields.io/badge/SQL_Server-E38C00?style=for-the-badge" height="25" alt="SQL Server">
     <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" height="25" alt="PostgreSQL">
     <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" height="25" alt="Docker">
     <img src="https://img.shields.io/badge/Playwright-E2574C?style=for-the-badge" height="25" alt="Playwright">
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/thanks-dark.svg">
+    <img src="assets/thanks.svg" width="100%" alt="Cảm ơn bạn! That means thank you in Vietnamese. Thanks for scrolling this far!">
+  </picture>
+</p>
