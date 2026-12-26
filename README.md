@@ -27,7 +27,7 @@ First author · SSRC 2026, the student research conference of IUH's IT faculty<b
       <p><b>Solo</b> · Unity 6, C#, PyTorch, FastAPI, Docker</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Khanhnlenguyen/vietnamese-absa-language-apps"><img src="assets/review-scorer.svg" width="100%" alt="Review Scorer: a red pen underlines a Vietnamese review on the web page and writes the marks 4 and 2, beside a heat map of 20 apps"></a>
+      <a href="https://github.com/Khanhnlenguyen/vietnamese-absa-language-apps"><img src="assets/review-scorer.svg" width="100%" alt="Review Scorer: a red pen underlines a Vietnamese review on the web page and writes the marks 5, ? and 2, beside a heat map of 20 apps"></a>
       <h3><a href="https://github.com/Khanhnlenguyen/vietnamese-absa-language-apps">Review Scorer</a></h3>
       <p>Reads Vietnamese app reviews, slang and emoji included, and underlines the words that moved each score. Its observatory charts what 622,000 reviews of 20 language apps complain about.</p>
       <p><b>Team of 3</b> · PyTorch, ViSoBERT, scikit-learn, JavaScript<br><a href="https://khanhnlenguyen.github.io/vietnamese-absa-language-apps/">Live demo</a></p>
