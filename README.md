@@ -5,7 +5,9 @@
   </picture>
 </h1>
 
-I'm a Computer Science student at the Industrial University of Ho Chi Minh City (IUH), working on computer vision, NLP and on-device AI. I train models, measure where they fail, and build them into apps that people can use.
+I am Khanh, an undergraduate pursuing an engineering degree in Computer Science at the Industrial University of Ho Chi Minh City (IUH). My interests lie where the foundations of computing meet practical software and intelligent systems. I am currently studying AI models, natural language processing, computer vision, game development with emerging technologies such as augmented reality (AR), and software testing.
+
+Looking ahead, I aim to earn a master's degree in Computer Science and build a career in teaching and research. I hope to contribute to computer science education while continuing to learn, investigate new ideas and develop practical applications.
 
 ## Research
 
