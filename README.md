@@ -229,11 +229,11 @@ The first mutation run let 24 planted faults through, which led to 5 new test ca
 ## Recently updated
 
 <!-- repos:start -->
-- [EnjoyChemistry](https://github.com/Khanhnlenguyen/EnjoyChemistry) · C# · 25 Dec 2026
-- [software-testing-qa-project](https://github.com/Khanhnlenguyen/software-testing-qa-project) · JavaScript · 25 Dec 2026
-- [llm-prompt-robustness](https://github.com/Khanhnlenguyen/llm-prompt-robustness) · Jupyter Notebook · 25 Dec 2026
 - [gstar-bookstore](https://github.com/Khanhnlenguyen/gstar-bookstore) · TypeScript · 25 Dec 2026
-- [pcb-defect-detection](https://github.com/Khanhnlenguyen/pcb-defect-detection) · Python · 24 Dec 2026
+- [vietnamese-absa-language-apps](https://github.com/Khanhnlenguyen/vietnamese-absa-language-apps) · Python · 25 Dec 2026
+- [pcb-defect-detection](https://github.com/Khanhnlenguyen/pcb-defect-detection) · JavaScript · 25 Dec 2026
+- [vietnamese-toxic-comment-classification](https://github.com/Khanhnlenguyen/vietnamese-toxic-comment-classification) · Python · 25 Dec 2026
+- [pcb-multi-dataset-yolo](https://github.com/Khanhnlenguyen/pcb-multi-dataset-yolo) · Jupyter Notebook · 25 Dec 2026
 <!-- repos:end -->
 
 <sub>This list refreshes itself every day with GitHub Actions.</sub>
