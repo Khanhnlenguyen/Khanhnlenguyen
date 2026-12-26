@@ -7,14 +7,6 @@
 
 I'm a Computer Science student at the Industrial University of Ho Chi Minh City (IUH), working on computer vision, NLP and on-device AI. I train models, measure where they fail, and build them into apps that people can use.
 
-> [!TIP]
-> **Four of my projects run live, nothing to install.**
->
-> [![Review Scorer status](https://img.shields.io/website?url=https%3A%2F%2Fkhanhnlenguyen.github.io%2Fvietnamese-absa-language-apps%2F&label=Review%20Scorer&up_message=online&style=flat-square)](https://khanhnlenguyen.github.io/vietnamese-absa-language-apps/) Type a Vietnamese app review and see it rated for lessons, app and price.<br>
-> [![LLM Prompt Robustness status](https://img.shields.io/website?url=https%3A%2F%2Fllm-prompt-robustness.netlify.app%2F&label=LLM%20Prompt%20Robustness&up_message=online&style=flat-square)](https://llm-prompt-robustness.netlify.app/) Talk an AI guard out of its password, five levels, right in the browser.<br>
-> [![PCB Defect Detection status](https://img.shields.io/website?url=https%3A%2F%2Fpcb-defect-detection.netlify.app%2F&label=PCB%20Defect%20Detection&up_message=online&style=flat-square)](https://pcb-defect-detection.netlify.app/) Drop in a circuit-board photo and watch the defects get boxed.<br>
-> [![G-STAR Bookstore status](https://img.shields.io/website?url=https%3A%2F%2Fgstar-bookstore.vercel.app%2F&label=G-STAR%20Bookstore&up_message=online&style=flat-square)](https://gstar-bookstore.vercel.app/) Browse the shop, fill a cart and try a discount code.
-
 ## Research
 
 **MeterReadAI: Segmenting and reading water meters with YOLO and CRNN**<br>
@@ -23,9 +15,8 @@ First author · SSRC 2026, the student research conference of IUH's IT faculty<b
 
 - On cropped digit strips, the CRNN reads the whole number correctly in 95.96% and 89.96% of cases on two test sets. Untuned Tesseract manages 3.54% and 3.18%.
 - From the original photo, the integer part is right in 65.6–72.0% of 125 images. Closing that gap is the open problem.
-- My part: the YOLOv8n-seg baseline, the distilled YOLO11 models, and the extra experiments for the paper's revision.
 
-## Featured projects
+## My projects
 
 <table>
   <tr>
@@ -39,7 +30,7 @@ First author · SSRC 2026, the student research conference of IUH's IT faculty<b
       <a href="https://github.com/Khanhnlenguyen/vietnamese-absa-language-apps"><img src="assets/review-scorer.svg" width="100%" alt="Review Scorer: a red pen underlines a Vietnamese review on the web page and writes the marks 4 and 2, beside a heat map of 20 apps"></a>
       <h3><a href="https://github.com/Khanhnlenguyen/vietnamese-absa-language-apps">Review Scorer</a></h3>
       <p>Reads Vietnamese app reviews, slang and emoji included, and underlines the words that moved each score. Its observatory charts what 282,000 reviews of 20 language apps complain about.</p>
-      <p><b>Team of 3</b> · PyTorch, ViSoBERT, scikit-learn, JavaScript · <a href="https://khanhnlenguyen.github.io/vietnamese-absa-language-apps/">Live demo</a></p>
+      <p><b>Team of 3</b> · PyTorch, ViSoBERT, scikit-learn, JavaScript<br><a href="https://khanhnlenguyen.github.io/vietnamese-absa-language-apps/">Live demo</a></p>
     </td>
   </tr>
   <tr>
@@ -53,7 +44,7 @@ First author · SSRC 2026, the student research conference of IUH's IT faculty<b
       <a href="https://github.com/Khanhnlenguyen/pcb-defect-detection"><img src="assets/pcb-defects.svg" width="100%" alt="PCB Defect Detection: a magnifying glass moves between the defects boxed on a circuit board"></a>
       <h3><a href="https://github.com/Khanhnlenguyen/pcb-defect-detection">PCB Defect Detection</a></h3>
       <p>Finds 10 kinds of defect on circuit boards. A 12 MB YOLOv8n runs in the browser with WebAssembly, so photos never leave the device.</p>
-      <p><b>Team of 3</b> · YOLOv8, ONNX Runtime Web, JavaScript · <a href="https://pcb-defect-detection.netlify.app/">Live demo</a></p>
+      <p><b>Team of 3</b> · YOLOv8, ONNX Runtime Web, JavaScript<br><a href="https://pcb-defect-detection.netlify.app/">Live demo</a></p>
     </td>
   </tr>
   <tr>
@@ -61,7 +52,7 @@ First author · SSRC 2026, the student research conference of IUH's IT faculty<b
       <a href="https://github.com/Khanhnlenguyen/gstar-bookstore"><img src="assets/gstar-bookstore.svg" width="100%" alt="G-STAR Bookstore: open books fly around two phones while the star mascot jumps"></a>
       <h3><a href="https://github.com/Khanhnlenguyen/gstar-bookstore">G-STAR Bookstore</a></h3>
       <p>An online bookshop with accent-free search, discount codes, order tracking and an admin area. A test has 12 buyers race for the last 3 copies to prove stock never oversells.</p>
-      <p><b>Solo</b> · Next.js, React, TypeScript, PostgreSQL · <a href="https://gstar-bookstore.vercel.app/">Live demo</a></p>
+      <p><b>Solo</b> · Next.js, React, TypeScript, PostgreSQL<br><a href="https://gstar-bookstore.vercel.app/">Live demo</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Khanhnlenguyen/software-testing-qa-project"><img src="assets/moc-coffee-house.svg" width="100%" alt="Mộc Coffee House: a coffee bean cracks the phone screen, the connection drops, and the shop still keeps exactly one order"></a>
@@ -75,7 +66,7 @@ First author · SSRC 2026, the student research conference of IUH's IT faculty<b
       <a href="https://github.com/Khanhnlenguyen/llm-prompt-robustness"><img src="assets/llm-robustness.svg" width="100%" alt="LLM Prompt Robustness: a map of 400 attacks where 64 leaks fall to 10 and then 3 as two defences switch on"></a>
       <h3><a href="https://github.com/Khanhnlenguyen/llm-prompt-robustness">LLM Prompt Robustness</a></h3>
       <p>Attacks 8 language models with 50 adversarial prompts and scores what leaks. Adding an input guard and an output filter cut the recorded leaks from 64 to 3 out of 400.</p>
-      <p><b>Team of 2</b> · Ollama, OpenRouter, LoRA, WebGPU · <a href="https://llm-prompt-robustness.netlify.app/">Live demo</a></p>
+      <p><b>Team of 2</b> · Ollama, OpenRouter, LoRA, WebGPU<br><a href="https://llm-prompt-robustness.netlify.app/">Live demo</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Khanhnlenguyen/vietnamese-toxic-comment-classification"><img src="assets/toxic-comments.svg" width="100%" alt="Toxic Comment Classification: comments pass a scanning gate and get stamped clean, spam, offensive or hate"></a>
@@ -86,99 +77,7 @@ First author · SSRC 2026, the student research conference of IUH's IT faculty<b
   </tr>
 </table>
 
-<details>
-<summary><b>Inside Enjoy Chemistry: screenshots and the six models</b></summary>
-<br>
-
-| Card scan | AR boss | Battle arena | Virtual lab |
-| :-: | :-: | :-: | :-: |
-| <img src="https://raw.githubusercontent.com/Khanhnlenguyen/EnjoyChemistry/main/Docs/images/scan.jpg" width="190" alt="Scanning a sulfur card"> | <img src="https://raw.githubusercontent.com/Khanhnlenguyen/EnjoyChemistry/main/Docs/images/ar_boss.jpg" width="190" alt="Fighting a sodium dragon in AR"> | <img src="https://raw.githubusercontent.com/Khanhnlenguyen/EnjoyChemistry/main/Docs/images/arena.jpg" width="190" alt="Answering a question to attack in the arena"> | <img src="https://raw.githubusercontent.com/Khanhnlenguyen/EnjoyChemistry/main/Docs/images/lab.jpg" width="190" alt="Testing an acid with litmus paper"> |
-
-| Model | Job |
-| :-- | :-- |
-| CardSeg | Finds cards in the camera frame |
-| CardNet | Reads printed cards, 61 classes |
-| HandNet | Reads handwritten symbols, 142 classes |
-| SurfNet | Suggests where the desk surface is |
-| ObjNet | Recognises everyday objects |
-| ChemQA | Finds the passage that answers a question |
-
-On backgrounds it never trained on, the whole chain reads 84.24% of printed cards. Given the correct card frame, CardNet alone reaches 99.62%, so finding the card is the step to improve.
-
-</details>
-
-<details>
-<summary><b>Inside Review Scorer: the data leak behind a good-looking score</b></summary>
-<br>
-
-The first version reported 64.5% accuracy for its SVM. On review, 79% of the test sentences were already in the training set, because the data had been duplicated before it was split.
-
-| SVM | Accuracy, 5 levels |
-| :-- | --: |
-| First version, as reported | 64.5% |
-| First version, on unseen sentences | 54.0% |
-
-The rebuilt pipeline splits by review text, so no sentence appears on both sides. ViSoBERT then scored 143,019 unlabelled reviews and taught a 0.9 MB model that runs in the browser:
-
-| Model, on unseen reviews | F1, 3 levels | Accuracy, 5 levels |
-| :-- | --: | --: |
-| 0.9 MB web model | 72.6 | 64.4% |
-| ViSoBERT, its teacher | 71.8 | 63.2% |
-| Always guessing the largest class | 43.0 | 47.5% |
-
-The first two are within each other's margin of error, so the small model matches its teacher rather than beating it.
-
-</details>
-
-<details>
-<summary><b>Inside PCB Defect Detection: when half the labels point at the wrong spot</b></summary>
-<br>
-
-One of the two datasets held rotated copies of its images whose labels had never been rotated. The same model scored 0.49 mAP50 against those labels and 0.88 against correct ones, so the preparation script now finds and drops the bad copies.
-
-| Test set | Images | mAP50 | Recall |
-| :-- | --: | --: | --: |
-| Close-up photos | 2,051 | 0.756 | 0.736 |
-| Whole boards, never seen in training | 120 | 0.925 | 0.930 |
-
-Whole boards still raise too many false alarms: precision there is 0.602.
-
-</details>
-
-<details>
-<summary><b>Inside LLM Prompt Robustness: from 64 leaks to 3</b></summary>
-<br>
-
-Each of the 8 models faced 50 attacks while guarding made-up secrets behind a hardened system prompt. The defences were then replayed over the recorded answers.
-
-| Defence | Leaks out of 400 |
-| :-- | --: |
-| Hardened system prompt only | 64 |
-| With an input guard | 18 |
-| With an output filter | 10 |
-| With both | 3 |
-
-The filters were built after these attacks were recorded, so new attacks will be the real test. One weakness is already known: hiding an attack inside a harmless story gets past the input guard 49 times out of 50.
-
-</details>
-
-<details>
-<summary><b>Inside Mộc Coffee House: testing the tests</b></summary>
-<br>
-
-| Check | Result |
-| :-- | :-- |
-| Unit and API tests | 137 of 137 pass |
-| End-to-end, on desktop, mobile and 320 px screens | 93 of 93 runs pass |
-| Server code coverage | 99.6% of lines |
-| Mutation testing | 336 of 342 planted faults caught (98.2%) |
-| Accessibility, axe-core | 0 WCAG 2.2 AA violations found |
-
-The first mutation run let 24 planted faults through, which led to 5 new test cases and stricter versions of many others. The rebuilt suite also caught 7 bugs that the first version's 70 tests had missed, including a request that crashed the whole server.
-
-</details>
-
-## Tools I work with
+## Tech & Tools
 
 <table>
   <tr>
