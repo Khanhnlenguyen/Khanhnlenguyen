@@ -124,15 +124,3 @@ First author · SSRC 2026, the student research conference of IUH's IT faculty<b
     </td>
   </tr>
 </table>
-
-## Recently updated
-
-<!-- repos:start -->
-- [gstar-bookstore](https://github.com/Khanhnlenguyen/gstar-bookstore) · TypeScript · 25 Dec 2026
-- [vietnamese-absa-language-apps](https://github.com/Khanhnlenguyen/vietnamese-absa-language-apps) · Python · 25 Dec 2026
-- [pcb-defect-detection](https://github.com/Khanhnlenguyen/pcb-defect-detection) · JavaScript · 25 Dec 2026
-- [vietnamese-toxic-comment-classification](https://github.com/Khanhnlenguyen/vietnamese-toxic-comment-classification) · Python · 25 Dec 2026
-- [pcb-multi-dataset-yolo](https://github.com/Khanhnlenguyen/pcb-multi-dataset-yolo) · Jupyter Notebook · 25 Dec 2026
-<!-- repos:end -->
-
-<sub>This list refreshes itself every day with GitHub Actions.</sub>
