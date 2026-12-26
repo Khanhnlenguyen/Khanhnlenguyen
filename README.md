@@ -77,7 +77,7 @@ First author · SSRC 2026, the student research conference of IUH's IT faculty<b
   </tr>
 </table>
 
-## Tech & Tools
+## Tools & Tech
 
 <table>
   <tr>
