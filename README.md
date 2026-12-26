@@ -130,6 +130,6 @@ First author · SSRC 2026, the student research conference of IUH's IT faculty<b
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/thanks-dark.svg">
-    <img src="assets/thanks.svg" width="100%" alt="Cảm ơn bạn! That means thank you in Vietnamese. Thanks for scrolling this far!">
+    <img src="assets/thanks.svg" width="100%" alt="Thank You! You made it to the end.">
   </picture>
 </p>
