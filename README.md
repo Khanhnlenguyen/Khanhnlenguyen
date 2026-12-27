@@ -133,3 +133,7 @@ First author · SSRC 2026, the student research conference of IUH's IT faculty<b
     <img src="assets/thanks.svg" width="100%" alt="Thank You! You made it to the end.">
   </picture>
 </p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Khanhnlenguyen&style=flat&color=007ec6" alt="Profile views">
+</p>
