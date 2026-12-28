@@ -51,20 +51,6 @@ First author · SSRC 2026, the student research conference of IUH's IT faculty<b
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Khanhnlenguyen/gstar-bookstore"><img src="assets/gstar-bookstore.svg" width="100%" alt="G-STAR Bookstore: open books fly around two phones while the star mascot jumps"></a>
-      <h3><a href="https://github.com/Khanhnlenguyen/gstar-bookstore">G-STAR Bookstore</a></h3>
-      <p>An online bookshop with accent-free search, discount codes, order tracking and an admin area. A test has 12 buyers race for the last 3 copies to prove stock never oversells.</p>
-      <p><b>Solo</b> · Next.js, React, TypeScript, PostgreSQL<br><a href="https://gstar-bookstore.vercel.app/">Live demo</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Khanhnlenguyen/software-testing-qa-project"><img src="assets/moc-coffee-house.svg" width="100%" alt="Mộc Coffee House: a coffee bean cracks the phone screen, the connection drops, and the shop still keeps exactly one order"></a>
-      <h3><a href="https://github.com/Khanhnlenguyen/software-testing-qa-project">Mộc Coffee House</a></h3>
-      <p>A drinks-ordering site built to be tested: unit, API, end-to-end, accessibility and mutation tests, including a connection that drops right after the order is placed.</p>
-      <p><b>Solo</b> · Node.js, Playwright, Stryker, axe-core, .NET</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <a href="https://github.com/Khanhnlenguyen/llm-prompt-robustness"><img src="assets/llm-robustness.svg" width="100%" alt="LLM Prompt Robustness: a map of 400 attacks where 64 leaks fall to 10 and then 3 as two defences switch on"></a>
       <h3><a href="https://github.com/Khanhnlenguyen/llm-prompt-robustness">LLM Prompt Robustness</a></h3>
       <p>Attacks 8 language models with 50 adversarial prompts and scores what leaks. Adding an input guard and an output filter cut the recorded leaks from 64 to 3 out of 400.</p>
@@ -75,6 +61,20 @@ First author · SSRC 2026, the student research conference of IUH's IT faculty<b
       <h3><a href="https://github.com/Khanhnlenguyen/vietnamese-toxic-comment-classification">Toxic Comment Classification</a></h3>
       <p>Collected 58,561 comments from Google Play and YouTube, labelled them with an LLM, had two people re-check 500, and compared 7 models from TF-IDF to PhoBERT.</p>
       <p><b>Team of 3</b> · PyTorch, PhoBERT, XLM-RoBERTa, TextCNN</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Khanhnlenguyen/gstar-bookstore"><img src="assets/gstar-bookstore.svg" width="100%" alt="G-STAR Bookstore: open books fly around two phones while the star mascot jumps"></a>
+      <h3><a href="https://github.com/Khanhnlenguyen/gstar-bookstore">G-STAR Bookstore</a></h3>
+      <p>An online bookshop with accent-free search, discount codes, order tracking and an admin area. A test has 12 buyers race for the last 3 copies to prove stock never oversells.</p>
+      <p><b>Solo</b> · Next.js, React, TypeScript, PostgreSQL<br><a href="https://gstar-bookstore.vercel.app/">Live demo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Khanhnlenguyen/software-testing-qa-project"><img src="assets/moc-coffee-house.svg" width="100%" alt="Mộc Coffee House: a coffee bean cracks the phone screen, the connection drops, and the shop still keeps exactly one order"></a>
+      <h3><a href="https://github.com/Khanhnlenguyen/software-testing-qa-project">Mộc Coffee House</a></h3>
+      <p>A drinks-ordering site built to be tested: unit, API, end-to-end, accessibility and mutation tests, including a connection that drops right after the order is placed.</p>
+      <p><b>Solo</b> · Node.js, Playwright, Stryker, axe-core, .NET</p>
     </td>
   </tr>
 </table>
