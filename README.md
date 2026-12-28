@@ -19,7 +19,7 @@ Water meters are hard to read from a photo. The digits are small, the glass refl
 
 - **Data:** 57,939 images merged from three public datasets, used to compare seven segmentation models.
 - **Cropped digits:** the CRNN reads the whole number correctly in 95.96% and 89.96% of cases on two test sets.
-- **Full photo:** the integer part is right in 65.6–72.0% of 125 images, so in our app a person confirms every reading. Closing that gap is our problem.
+- **Full photo:** the integer part is right in 65.6–72.0% of 125 images, so in our app a person confirms every reading. Closing that gap is our next step.
 
 ## My projects
 
